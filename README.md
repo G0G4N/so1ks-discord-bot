@@ -43,9 +43,6 @@ SO1KS_AUTH_DATABASE_URL=postgresql://user:password@host:5432/auth_database
 SO1KS_ACCOUNT_LINK_URL=https://example.com/account
 ```
 
-Keep `.env` private. It is excluded by `.gitignore`; never commit real tokens,
-database passwords, or connection strings.
-
 The bot needs permission to view the configured channel, send messages, embed
 links, and read message history. Enable the `bot` and `applications.commands`
 scopes when inviting it to a server.
