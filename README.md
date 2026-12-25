@@ -1,4 +1,4 @@
-# SO1KS Discord Bot
+# So1ks Discord Bot
 
 A Discord bot that connects SO1KS events to a Discord server. It publishes and
 updates event posts, lets linked members RSVP with buttons, and provides slash
